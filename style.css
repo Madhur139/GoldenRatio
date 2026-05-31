@@ -1,0 +1,688 @@
+  * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+  }
+
+
+
+  html {
+      scroll-behavior: smooth;
+  }
+
+  body {
+      background: #EDEAE5;
+      color: #1a1a18;
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+      text-decoration: none;
+      color: inherit;
+  }
+
+  img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+  }
+
+  /*----------------------- NAV */
+  nav {
+
+
+      background-color: #1a1a18;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 48px;
+
+      mix-blend-mode: normal;
+  }
+
+  .nav-logo {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 25px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #f8f6f2;
+      white-space: nowrap;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+  }
+
+  .nav-links a {
+      cursor: pointer;
+      font-family: 'Jost', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #f8f6f2;
+      opacity: 0.9;
+  }
+
+  .nav-links a:hover {
+      opacity: 1;
+  }
+
+  /*--------------- HERO --------------------*/
+  .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+  }
+
+  .hero-img {
+      position: absolute;
+      inset: 0;
+  }
+
+  .hero-img img {
+      object-position: center center;
+      filter: brightness(0.72);
+  }
+
+  .hero-content {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 0 48px 80px;
+  }
+
+  .hero-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(52px, 8vw, 110px);
+      font-weight: 300;
+      line-height: 1.0;
+      color: #f8f6f2;
+      letter-spacing: -0.01em;
+  }
+
+  .hero-title span {
+      display: block;
+      font-style: italic;
+  }
+
+  .hero-sub {
+      margin-top: 18px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(18px, 2.2vw, 28px);
+      font-weight: 300;
+      font-style: italic;
+      color: rgba(248, 246, 242, 0.8);
+      letter-spacing: 0.02em;
+  }
+
+
+
+  /*---------------------- ABOUT --------------------------*/
+
+  section {
+      padding: 100px 48px;
+  }
+
+  .section-label {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #6b6860;
+      margin-bottom: 32px;
+  }
+
+  .section-link {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #1a1a18;
+      border-bottom: 1px solid #1a1a18;
+      padding-bottom: 2px;
+      margin-bottom: 48px;
+  }
+  .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+  }
+
+
+
+  .about-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(28px, 3.5vw, 46px);
+      font-weight: 400;
+      line-height: 1.25;
+      margin-bottom: 40px;
+      max-width: 520px;
+  }
+
+  .about-sub {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 500;
+      color: #1a1a18;
+      margin-bottom: 20px;
+      font-style: italic;
+  }
+
+  .about-body {
+      font-size: 14px;
+      line-height: 1.85;
+      color: #6b6860;
+      max-width: 460px;
+  }
+
+  .about-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 300px 220px;
+      gap: 12px;
+  }
+
+  .about-images .img-big {
+      grid-column: 1 / 3;
+      height: 300px;
+      overflow: hidden;
+  }
+
+  .about-images .img-sm {
+      height: 220px;
+      overflow: hidden;
+  }
+
+  /*-------------------- PROCESS ---------------------*/
+  .process {
+      background: #1a1a18;
+      color: #f8f6f2;
+  }
+
+  .process .section-label {
+      color: rgba(248, 246, 242, 0.4);
+  }
+
+  .process .section-link {
+      color: #f8f6f2;
+      border-color: #f8f6f2;
+  }
+
+  .process-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+  }
+
+  .process-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(24px, 3vw, 40px);
+      font-weight: 300;
+      font-style: italic;
+      line-height: 1.35;
+      margin-bottom: 48px;
+      max-width: 480px;
+  }
+
+  .process-list {
+      list-style: none;
+      border-top: 1px solid rgba(248, 246, 242, 0.15);
+  }
+
+  .process-list li {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(248, 246, 242, 0.1);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(248, 246, 242, 0.75);
+  }
+
+  .process-list li span.num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 300;
+      color: rgba(248, 246, 242, 0.3);
+      min-width: 28px;
+  }
+
+  .process-img {
+    
+      height: 720px;
+      overflow: hidden;
+  }
+
+  /* ------------------ TEAM -------------------- */
+  .team-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+  }
+
+  .team-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(22px, 2.8vw, 36px);
+      font-weight: 500;
+      font-style: italic;
+      margin-bottom: 24px;
+  }
+
+  .team-body {
+      font-size: 14px;
+      line-height: 1.85;
+      color: #6b6860;
+      max-width: 420px;
+  }
+
+  .team-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+  }
+
+  .team-images .img-tall {
+      height: 380px;
+      overflow: hidden;
+  }
+
+  /*----------------- PROJECTS ----------------------*/
+  .projects {
+      background: #f8f6f2;
+  }
+
+  .projects-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 60px;
+  }
+
+  .projects-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(28px, 3.5vw, 46px);
+      font-weight: 300;
+      font-style: italic;
+  }
+
+  .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+  }
+
+  .project-card {
+      cursor: pointer;
+  }
+
+  .project-card:first-child,
+  .project-card:nth-child(2) {
+      grid-column: span 1;
+  }
+
+  .project-img {
+      height: 260px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      background: #c8c4be;
+  }
+
+  .project-cat {
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #6b6860;
+      margin-bottom: 6px;
+  }
+
+  .project-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 400;
+  }
+
+  .project-year {
+      font-size: 12px;
+      color: #6b6860;
+      margin-top: 4px;
+  }
+
+  /*-------------------- STORIES ----------------------*/
+  .stories-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 60px;
+  }
+
+  .stories-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(28px, 3.5vw, 46px);
+      font-weight: 300;
+      font-style: italic;
+  }
+
+  .stories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+  }
+
+  .story-card {
+      cursor: pointer;
+  }
+
+  .story-img {
+      height: 220px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      background: #c8c4be;
+  }
+
+  .story-meta {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #6b6860;
+      margin-bottom: 8px;
+  }
+
+  .story-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
+      font-weight: 400;
+      line-height: 1.3;
+  }
+
+  /*------------------ FOOTER --------------------*/
+  footer {
+      background: #1a1a18;
+      color: #f8f6f2;
+      padding: 80px 48px 48px;
+  }
+
+  .footer-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 60px;
+      padding-bottom: 60px;
+      border-bottom: 1px solid rgba(248, 246, 242, 0.1);
+      margin-bottom: 40px;
+  }
+
+  .footer-logo {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 33px;
+      font-weight: lighter;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      opacity: 0.9;
+  }
+
+  .footer-tagline {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 28px;
+      font-style: italic;
+      font-weight: 300;
+      line-height: 1.3;
+      opacity: 0.85;
+  }
+
+  .footer-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+  }
+
+  .footer-nav a {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.6;
+  }
+
+  .footer-nav a:hover {
+      opacity: 1;
+  }
+
+  .footer-contact p {
+      font-size: 13px;
+      color: rgba(248, 246, 242, 0.6);
+      line-height: 2;
+  }
+
+  .footer-contact a {
+      color: rgba(248, 246, 242, 0.6);
+  }
+
+  .footer-social {
+      display: flex;
+      gap: 24px;
+      margin-top: 24px;
+  }
+
+  .footer-social a {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.5;
+  }
+
+  .footer-social a:hover {
+      opacity: 1;
+  }
+
+  .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .footer-copy {
+      font-size: 11px;
+      opacity: 0.35;
+      letter-spacing: 0.06em;
+  }
+
+  .footer-credits {
+      font-size: 11px;
+      opacity: 0.3;
+  }
+
+  .footer-credits a {
+      opacity: 1;
+      color: rgba(248, 246, 242, 0.55);
+  }
+
+
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+ 
+   
+      nav {
+          padding: 18px 24px;
+          position: relative;
+      }
+ 
+      .nav-hamburger {
+          display: flex;
+      }
+ 
+      .nav-links {
+          display: none;
+          flex-direction: column;
+          gap: 0;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: #1a1a18;
+          padding: 16px 24px 24px;
+          z-index: 200;
+      }
+ 
+      .nav-links.open {
+          display: flex;
+      }
+ 
+      .nav-links li {
+          border-bottom: 1px solid rgba(248, 246, 242, 0.08);
+      }
+ 
+      .nav-links a {
+          display: block;
+          padding: 14px 0;
+      }
+ 
+   
+      section {
+          padding: 70px 24px;
+      }
+ 
+      .hero-content {
+          padding: 0 24px 60px;
+      }
+ 
+
+      .about-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+      }
+ 
+      .about-images {
+          grid-template-rows: 240px 180px;
+      }
+ 
+      .about-images .img-big {
+          height: 240px;
+      }
+ 
+      .about-images .img-sm {
+          height: 180px;
+      }
+ 
+  
+      .process-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+      }
+ 
+      .process-img {
+          height: 420px;
+      }
+ 
+    
+      .team-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+      }
+ 
+    
+      .team-grid  div  .img-tall {
+          width: 100% !important;
+          height: 340px ;
+          grid-column: auto;
+      }
+ 
+      .team-images {
+          grid-template-columns: 1fr 1fr;
+      }
+ 
+      .team-images .img-tall {
+          height: 280px;
+      }
+ 
+   
+      .projects-grid,
+      .stories-grid {
+          grid-template-columns: 1fr 1fr;
+      }
+ 
+   
+      .footer-top {
+          grid-template-columns: 1fr;
+          gap: 36px;
+      }
+ 
+      .footer-bottom {
+          flex-direction: column;
+          gap: 10px;
+          text-align: center;
+      }
+  }
+ 
+ 
+  @media (max-width: 580px) {
+ 
+      section {
+          padding: 56px 20px;
+      }
+ 
+      .projects-grid,
+      .stories-grid {
+          grid-template-columns: 1fr;
+      }
+ 
+   
+      .team-images {
+          grid-template-columns: 1fr;
+      }
+ 
+      .team-images .img-tall {
+          height: 260px; 
+      }
+ 
+      .team-grid > div > .img-tall {
+          width: 100% ;
+          height: 280px ;
+          grid-column: auto;
+      }
+ 
+      .process-img {
+          height: 320px;
+      }
+ 
+      
+      footer {
+          padding: 60px 20px 40px;
+      }
+ 
+      .footer-social {
+          flex-wrap: wrap;
+          gap: 16px;
+      }
+ 
+     
+      .projects-header,
+      .stories-header {
+          flex-direction: column;
+          gap: 8px;
+      }
+ 
+      .projects-header .section-link,
+      .stories-header .section-link {
+          margin-top: 0;
+      }
+  }
